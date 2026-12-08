@@ -1,0 +1,1 @@
+Personnalisez les couleurs du thème Modus directement depuis l'interface d'administration de Piwigo, sans modifier de fichiers CSS.

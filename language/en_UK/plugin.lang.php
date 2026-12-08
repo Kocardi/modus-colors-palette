@@ -1,0 +1,31 @@
+<?php
+$lang['Personnalisation thème Modus'] = 'Modus Theme Customization';
+$lang['Paramètres enregistrés avec succès.'] = 'Settings saved successfully.';
+$lang['Les couleurs par défaut ont été restaurées.'] = 'Default colors have been restored.';
+$lang['Attention : le thème Modus ne semble pas être le thème par défaut actif actuellement.'] = 'Warning: the Modus theme does not appear to be the active default theme currently.';
+$lang['Couleurs générales de la page'] = 'General page colors';
+$lang['Fond général de la galerie'] = 'General gallery background';
+$lang['Couleur du texte principal'] = 'Main text color';
+$lang['Couleur des liens'] = 'Links color';
+$lang['Couleur des liens au survol'] = 'Links hover color';
+$lang['En-tête, Menu et Barre de recherche'] = 'Header, Menu and Search bar';
+$lang['Fond du bandeau de titre (.titrePage)'] = 'Title banner background (.titrePage)';
+$lang['Texte du bandeau de titre'] = 'Title banner text';
+$lang['Fond de la barre de menu (#menubar)'] = 'Menu bar background (#menubar)';
+$lang['Texte de la barre de menu'] = 'Menu bar text';
+$lang['Fond du menu déroulant (#menubar dd)'] = 'Dropdown menu background (#menubar dd)';
+$lang['Texte du menu déroulant'] = 'Dropdown menu text';
+$lang['Fond de la barre de recherche'] = 'Search bar background';
+$lang['Texte de la barre de recherche'] = 'Search bar text';
+$lang['Page photo (Outils, Infos et Commentaires)'] = 'Photo page (Toolbar, Info and Comments)';
+$lang['Fond de la barre d\'outils (#imageToolBar)'] = 'Toolbar background (#imageToolBar)';
+$lang['Icônes / Texte barre d\'outils'] = 'Toolbar icons / text';
+$lang['Fond du cadre infos image (#imageInfos)'] = 'Image info box background (#imageInfos)';
+$lang['Texte du cadre infos image'] = 'Image info box text';
+$lang['Fond des commentaires (#comments)'] = 'Comments background (#comments)';
+$lang['Texte des commentaires'] = 'Comments text';
+$lang['Enregistrer les couleurs'] = 'Save colors';
+$lang['Réinitialiser par défaut'] = 'Reset to default';
+$lang['Aperçu en direct'] = 'Live preview';
+$lang['Couleur du nombre de photos (albums)'] = 'Color for the number of photos (albums)';
+

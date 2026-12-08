@@ -1,0 +1,1 @@
+Customize the colors of the Modus theme directly from the Piwigo administration panel, without editing CSS files.

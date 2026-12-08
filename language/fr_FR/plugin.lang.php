@@ -1,0 +1,31 @@
+<?php
+$lang['Personnalisation thème Modus'] = 'Personnalisation thème Modus';
+$lang['Paramètres enregistrés avec succès.'] = 'Paramètres enregistrés avec succès.';
+$lang['Les couleurs par défaut ont été restaurées.'] = 'Les couleurs par défaut ont été restaurées.';
+$lang['Attention : le thème Modus ne semble pas être le thème par défaut actif actuellement.'] = 'Attention : le thème Modus ne semble pas être le thème par défaut actif actuellement.';
+$lang['Couleurs générales de la page'] = 'Couleurs générales de la page';
+$lang['Fond général de la galerie'] = 'Fond général de la galerie';
+$lang['Couleur du texte principal'] = 'Couleur du texte principal';
+$lang['Couleur des liens'] = 'Couleur des liens';
+$lang['Couleur des liens au survol'] = 'Couleur des liens au survol';
+$lang['En-tête, Menu et Barre de recherche'] = 'En-tête, Menu et Barre de recherche';
+$lang['Fond du bandeau de titre (.titrePage)'] = 'Fond du bandeau de titre (.titrePage)';
+$lang['Texte du bandeau de titre'] = 'Texte du bandeau de titre';
+$lang['Fond de la barre de menu (#menubar)'] = 'Fond de la barre de menu (#menubar)';
+$lang['Texte de la barre de menu'] = 'Texte de la barre de menu';
+$lang['Fond du menu déroulant (#menubar dd)'] = 'Fond du menu déroulant (#menubar dd)';
+$lang['Texte du menu déroulant'] = 'Texte du menu déroulant';
+$lang['Fond de la barre de recherche'] = 'Fond de la barre de recherche';
+$lang['Texte de la barre de recherche'] = 'Texte de la barre de recherche';
+$lang['Page photo (Outils, Infos et Commentaires)'] = 'Page photo (Outils, Infos et Commentaires)';
+$lang['Fond de la barre d\'outils (#imageToolBar)'] = 'Fond de la barre d\'outils (#imageToolBar)';
+$lang['Icônes / Texte barre d\'outils'] = 'Icônes / Texte barre d\'outils';
+$lang['Fond du cadre infos image (#imageInfos)'] = 'Fond du cadre infos image (#imageInfos)';
+$lang['Texte du cadre infos image'] = 'Texte du cadre infos image';
+$lang['Fond des commentaires (#comments)'] = 'Fond des commentaires (#comments)';
+$lang['Texte des commentaires'] = 'Texte des commentaires';
+$lang['Enregistrer les couleurs'] = 'Enregistrer les couleurs';
+$lang['Réinitialiser par défaut'] = 'Réinitialiser par défaut';
+$lang['Aperçu en direct'] = 'Aperçu en direct';
+$lang['Couleur du nombre de photos (albums)'] = 'Couleur du nombre de photos (albums)';
+
