@@ -55,16 +55,16 @@ function pmodus_inject_css()
       color: ' . htmlspecialchars($album_count) . ' !important;
     }
     /* Bandeau de titre et fil d\'Ariane */
-    .titrePage {
+    .titrePage, .browsePath {
       background-color: ' . htmlspecialchars($cfg['bg_header']) . ' !important;
       background-image: none !important;
       color: ' . htmlspecialchars($cfg['text_header']) . ' !important;
     }
-    .titrePage a {
+    .titrePage a, .browsePath a, .browsePath .delim, .browsePath .sep, .browsePath > span:not(.badge):not(.catCount):not(.count) {
       color: ' . htmlspecialchars($cfg['text_header']) . ' !important;
     }
     /* Compteur de photos dans le fil d\'Ariane */
-    .titrePage .badge, .browsePath .badge, .titrePage .catCount, .browsePath .catCount, .titrePage span.count, .browsePath span {
+    .titrePage .badge, .browsePath .badge, .titrePage .catCount, .browsePath .catCount, .titrePage span.count, .browsePath span.count {
       color: ' . htmlspecialchars($breadcrumb_count) . ' !important;
     }
     /* Barre de menu principale */
